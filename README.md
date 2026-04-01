@@ -6,7 +6,7 @@ This project is a 4-layer industrial-grade sensor interface PCB designed to hand
 
 ---
 
-![PCB Front](/Pcb Front.png)
+![PCB Front](pcb_front.png)
 
 ## 📌 Overview
 
