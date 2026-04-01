@@ -6,8 +6,6 @@ This project is a 4-layer industrial-grade sensor interface PCB designed to hand
 
 ---
 
-![PCB Front](pcb_front.png)
-
 ## 📌 Overview
 
 The board accepts a **24V DC input** and generates regulated **5V and 3.3V rails**. It supports multiple industrial signal types including:
