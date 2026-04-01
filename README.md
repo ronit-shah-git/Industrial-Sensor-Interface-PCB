@@ -5,7 +5,9 @@
 This project is a 4-layer industrial-grade sensor interface PCB designed to handle multiple types of industrial signals and convert them into MCU-readable inputs using an STM32 microcontroller.
 
 ---
-
+<p align="center">
+  <img src="pcb-front.png" width="420">
+</p>
 ## 📌 Overview
 
 The board accepts a **24V DC input** and generates regulated **5V and 3.3V rails**. It supports multiple industrial signal types including:
